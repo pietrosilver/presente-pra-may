@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contagem de dias</title>
+    <link rel="stylesheet" href="./src/input.css" />
+    <link rel="stylesheet" href="./dist/output.css" />
+    <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+</head>
+<body>
+    <main class="w-full h-screen flex justify-center items-center bg-gray-200">
+    <div class="bg-gradient-to-br from-red-500 to-white w-80 h-90 border-2 border-amber-50 flex flex-col rounded-4xl shadow-[1px_1px_6px_6px_gray] animate__animated animate__zoomIn">
+        <header>
+            <h2 class="text-center mt-10 text-2xl font-mono text-amber-50">Estamos juntos há:</h2>
+        </header>
+        <div class="mt-5">
+            <p class="text-center text-red-800 mt-10 font-bold" id="days-div"></p>
+        </div>
+         <div>
+            <p class="text-center text-amber-50 mt-10 font-bold">Mas eu já te amava desde: <span class="font-bold text-red-800" id="nascimento"></span></p>
+         </div>
+    </div>
+    </main>
+    <script src="script.js" defer></script>
+</body>
+</html>
